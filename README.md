@@ -1,3 +1,5 @@
+<<<<<<< HEAD
+
 # My Portfolio
 
 Welcome to my personal portfolio repository!
@@ -41,3 +43,10 @@ Ambalika Institute
 ---
 
 ⭐ Thank you for visiting my portfolio!
+=======
+
+# My-Portfolio
+
+This repository contains my Portfolio.
+
+> > > > > > > 36359343dd1dc87e4366f582808b84fab23fcab9
